@@ -1,0 +1,12 @@
+{
+  "brand": "Falcon Coffee",
+  "order": {
+    "drinkType": "iced coffee",
+    "size": "medium",
+    "milk": "almond",
+    "extras": [
+      "vanilla"
+    ],
+    "name": "Rita Punya"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "brand": "Falcon Coffee",
+  "order": {
+    "drinkType": "latte",
+    "size": "medium",
+    "milk": "almond",
+    "extras": [
+      "vanilla"
+    ],
+    "name": "Srita"
+  }
+}
